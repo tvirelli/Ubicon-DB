@@ -1,0 +1,18 @@
+[
+ {
+  "id": "blisslights-sky-lite-evolve",
+  "name": "BlissLights Sky Lite Evolve",
+  "vendor": "BlissLights",
+  "model": "Sky Lite Evolve",
+  "category": "light",
+  "keywords": [
+   "blisshome",
+   "star projector",
+   "galaxy projector",
+   "night light",
+   "tuya"
+  ],
+  "icon": "icons/blisslights-sky-lite-evolve.png",
+  "contributor": "Matt Warner"
+ }
+]

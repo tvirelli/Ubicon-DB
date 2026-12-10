@@ -13,5 +13,19 @@
   ],
   "icon": "icons/kindle-scribe.png",
   "contributor": "Tony Virelli"
+ },
+ {
+  "id": "amazon-fire-hd-8-plus",
+  "name": "Amazon Fire HD 8 Plus",
+  "vendor": "Amazon",
+  "model": "Fire HD 8 Plus (2022)",
+  "category": "tablet",
+  "keywords": [
+   "fire tablet",
+   "kids tablet",
+   "fire os"
+  ],
+  "icon": "icons/amazon-fire-hd-8-plus.png",
+  "contributor": "Matt Warner"
  }
 ]

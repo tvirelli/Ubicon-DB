@@ -1,0 +1,17 @@
+[
+ {
+  "id": "suntouch-sunstat-commandplus",
+  "name": "SunTouch SunStat CommandPlus",
+  "vendor": "SunTouch",
+  "model": "SunStat CommandPlus",
+  "category": "thermostat",
+  "keywords": [
+   "floor heating",
+   "radiant floor",
+   "watts",
+   "heated floor thermostat"
+  ],
+  "icon": "icons/suntouch-sunstat-commandplus.png",
+  "contributor": "Matt Warner"
+ }
+]

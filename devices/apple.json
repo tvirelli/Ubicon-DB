@@ -1,0 +1,16 @@
+[
+ {
+  "id": "apple-iphone-16-pro-max",
+  "name": "iPhone 16 Pro Max",
+  "vendor": "Apple",
+  "model": "iPhone 16 Pro Max",
+  "category": "phone",
+  "keywords": [
+   "iphone",
+   "ios",
+   "smartphone"
+  ],
+  "icon": "icons/apple-iphone-16-pro-max.png",
+  "contributor": "Matt Warner"
+ }
+]

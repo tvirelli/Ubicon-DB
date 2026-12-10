@@ -1,0 +1,17 @@
+[
+ {
+  "id": "smart-oil-gauge-duo",
+  "name": "Smart Oil Gauge Duo",
+  "vendor": "Smart Oil Gauge",
+  "model": "Duo",
+  "category": "sensor",
+  "keywords": [
+   "heating oil",
+   "tank monitor",
+   "oil tank",
+   "fuel gauge"
+  ],
+  "icon": "icons/smart-oil-gauge-duo.png",
+  "contributor": "Matt Warner"
+ }
+]

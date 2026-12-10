@@ -1,0 +1,17 @@
+[
+ {
+  "id": "hatch-rest-2nd-gen",
+  "name": "Hatch Rest 2nd Gen",
+  "vendor": "Hatch",
+  "model": "Rest 2nd Gen",
+  "category": "speaker",
+  "keywords": [
+   "sound machine",
+   "night light",
+   "white noise",
+   "baby"
+  ],
+  "icon": "icons/hatch-rest-2nd-gen.png",
+  "contributor": "Matt Warner"
+ }
+]

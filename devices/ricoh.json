@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ricoh-scansnap-ix1600",
+  "name": "Ricoh ScanSnap iX1600",
+  "vendor": "Ricoh",
+  "model": "ScanSnap iX1600",
+  "category": "printer",
+  "keywords": [
+   "scanner",
+   "document scanner",
+   "fujitsu",
+   "pfu",
+   "scansnap"
+  ],
+  "icon": "icons/ricoh-scansnap-ix1600.png",
+  "contributor": "Matt Warner"
+ }
+]

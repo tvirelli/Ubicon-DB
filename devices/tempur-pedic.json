@@ -1,0 +1,17 @@
+[
+ {
+  "id": "tempur-ergo-prosmart",
+  "name": "TEMPUR-Ergo ProSmart",
+  "vendor": "Tempur-Pedic",
+  "model": "TEMPUR-Ergo ProSmart",
+  "category": "other",
+  "keywords": [
+   "adjustable base",
+   "bed",
+   "sleeptracker",
+   "smart bed"
+  ],
+  "icon": "icons/tempur-ergo-prosmart.png",
+  "contributor": "Matt Warner"
+ }
+]

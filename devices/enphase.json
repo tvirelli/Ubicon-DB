@@ -1,0 +1,17 @@
+[
+ {
+  "id": "enphase-iq-gateway",
+  "name": "Enphase IQ Gateway",
+  "vendor": "Enphase",
+  "model": "IQ Gateway",
+  "category": "energy",
+  "keywords": [
+   "envoy",
+   "solar",
+   "solar monitor",
+   "inverter"
+  ],
+  "icon": "icons/enphase-iq-gateway.png",
+  "contributor": "Matt Warner"
+ }
+]

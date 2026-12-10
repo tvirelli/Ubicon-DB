@@ -1,0 +1,16 @@
+[
+ {
+  "id": "wyze-scale-ultra",
+  "name": "Wyze Scale Ultra",
+  "vendor": "Wyze",
+  "model": "Scale Ultra",
+  "category": "other",
+  "keywords": [
+   "smart scale",
+   "bathroom scale",
+   "body composition"
+  ],
+  "icon": "icons/wyze-scale-ultra.png",
+  "contributor": "Matt Warner"
+ }
+]

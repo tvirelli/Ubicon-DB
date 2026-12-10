@@ -1,0 +1,16 @@
+[
+ {
+  "id": "meross-msg100",
+  "name": "Meross Smart Garage Door Opener",
+  "vendor": "Meross",
+  "model": "MSG100",
+  "category": "iot_hub",
+  "keywords": [
+   "garage door",
+   "garage opener",
+   "homekit"
+  ],
+  "icon": "icons/meross-msg100.png",
+  "contributor": "Matt Warner"
+ }
+]

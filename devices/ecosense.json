@@ -1,0 +1,16 @@
+[
+ {
+  "id": "ecosense-ecoqube",
+  "name": "Ecosense EcoQube",
+  "vendor": "Ecosense",
+  "model": "EcoQube",
+  "category": "sensor",
+  "keywords": [
+   "radon",
+   "radon monitor",
+   "air quality"
+  ],
+  "icon": "icons/ecosense-ecoqube.png",
+  "contributor": "Matt Warner"
+ }
+]

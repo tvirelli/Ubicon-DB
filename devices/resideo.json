@@ -1,0 +1,18 @@
+[
+ {
+  "id": "resideo-6290w",
+  "name": "Resideo 6290W Keypad",
+  "vendor": "Resideo",
+  "model": "6290W",
+  "category": "other",
+  "keywords": [
+   "alarm keypad",
+   "security panel",
+   "touchscreen",
+   "honeywell",
+   "vista"
+  ],
+  "icon": "icons/resideo-6290w.png",
+  "contributor": "Matt Warner"
+ }
+]

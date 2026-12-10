@@ -1,0 +1,17 @@
+[
+ {
+  "id": "canon-imageclass-mf632cdw",
+  "name": "Canon imageCLASS MF632Cdw",
+  "vendor": "Canon",
+  "model": "imageCLASS MF632Cdw",
+  "category": "printer",
+  "keywords": [
+   "laser printer",
+   "color laser",
+   "all-in-one",
+   "mfp"
+  ],
+  "icon": "icons/canon-imageclass-mf632cdw.png",
+  "contributor": "Matt Warner"
+ }
+]

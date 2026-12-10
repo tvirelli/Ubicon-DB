@@ -1,0 +1,16 @@
+[
+ {
+  "id": "motorola-razr-fold",
+  "name": "Motorola razr fold",
+  "vendor": "Motorola",
+  "model": "razr fold",
+  "category": "phone",
+  "keywords": [
+   "foldable",
+   "android",
+   "razr"
+  ],
+  "icon": "icons/motorola-razr-fold.png",
+  "contributor": "Matt Warner"
+ }
+]
