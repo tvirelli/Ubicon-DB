@@ -1,0 +1,19 @@
+[
+ {
+  "id": "homatics-box-r-4k-plus",
+  "name": "Homatics Box R 4K Plus",
+  "vendor": "Homatics",
+  "model": "Box R 4K Plus",
+  "category": "tv",
+  "keywords": [
+   "streaming",
+   "media player",
+   "google tv",
+   "android tv",
+   "set-top box",
+   "box-r-4k-plus"
+  ],
+  "icon": "icons/homatics-box-r-4k-plus.png",
+  "contributor": "Matt Warner"
+ }
+]

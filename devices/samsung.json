@@ -1,0 +1,17 @@
+[
+ {
+  "id": "samsung-hw-q990d",
+  "name": "Samsung HW-Q990D",
+  "vendor": "Samsung",
+  "model": "HW-Q990D",
+  "category": "speaker",
+  "keywords": [
+   "soundbar",
+   "q990d",
+   "q-series",
+   "dolby atmos"
+  ],
+  "icon": "icons/samsung-hw-q990d.png",
+  "contributor": "Matt Warner"
+ }
+]

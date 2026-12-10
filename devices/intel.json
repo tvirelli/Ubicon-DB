@@ -1,0 +1,20 @@
+[
+ {
+  "id": "intel-nuc-13-pro-tall",
+  "name": "Intel NUC 13 Pro (Tall)",
+  "vendor": "Intel",
+  "model": "NUC13ANH",
+  "category": "computer",
+  "keywords": [
+   "nuc",
+   "mini pc",
+   "arena canyon",
+   "nuc13anhi7",
+   "nuc13anhi5",
+   "nuc13anhi3",
+   "homelab"
+  ],
+  "icon": "icons/intel-nuc-13-pro-tall.png",
+  "contributor": "Matt Warner"
+ }
+]
