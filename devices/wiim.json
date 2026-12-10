@@ -1,0 +1,16 @@
+[
+ {
+  "id": "wiim-amp-ultra",
+  "name": "WiiM Amp Ultra",
+  "vendor": "WiiM",
+  "model": "Amp Ultra",
+  "category": "av",
+  "keywords": [
+   "amplifier",
+   "streamer",
+   "linkplay"
+  ],
+  "icon": "icons/wiim-amp-ultra.png",
+  "contributor": "Matt Warner"
+ }
+]

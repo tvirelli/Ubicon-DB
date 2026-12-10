@@ -1,0 +1,18 @@
+[
+ {
+  "id": "mitsubishi-electric-msz-fs",
+  "name": "Mitsubishi Electric MSZ-FS",
+  "vendor": "Mitsubishi Electric",
+  "model": "MSZ-FS",
+  "category": "hvac",
+  "keywords": [
+   "mini split",
+   "ductless",
+   "heat pump",
+   "kumo cloud",
+   "wall unit"
+  ],
+  "icon": "icons/mitsubishi-electric-msz-fs.png",
+  "contributor": "Matt Warner"
+ }
+]

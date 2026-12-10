@@ -27,5 +27,19 @@
   ],
   "icon": "icons/rog-xbox-ally-x.png",
   "contributor": "Tony Virelli"
+ },
+ {
+  "id": "asus-vivobook-s16-m5606wa",
+  "name": "ASUS Vivobook S 16 OLED",
+  "vendor": "ASUS",
+  "model": "M5606WA",
+  "category": "computer",
+  "keywords": [
+   "laptop",
+   "vivobook",
+   "notebook"
+  ],
+  "icon": "icons/asus-vivobook-s16-m5606wa.png",
+  "contributor": "Matt Warner"
  }
 ]

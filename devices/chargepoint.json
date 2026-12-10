@@ -1,0 +1,16 @@
+[
+ {
+  "id": "chargepoint-home-flex",
+  "name": "ChargePoint Home Flex",
+  "vendor": "ChargePoint",
+  "model": "Home Flex",
+  "category": "energy",
+  "keywords": [
+   "ev charger",
+   "level 2",
+   "electric vehicle"
+  ],
+  "icon": "icons/chargepoint-home-flex.png",
+  "contributor": "Matt Warner"
+ }
+]

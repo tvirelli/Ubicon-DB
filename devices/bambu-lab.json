@@ -26,5 +26,19 @@
   ],
   "icon": "icons/bambu-lab-x2d.png",
   "contributor": "Tony Virelli"
+ },
+ {
+  "id": "bambu-lab-p2s",
+  "name": "Bambu Lab P2S",
+  "vendor": "Bambu Lab",
+  "model": "P2S",
+  "category": "3d_printer",
+  "keywords": [
+   "3d printer",
+   "fdm",
+   "bambu"
+  ],
+  "icon": "icons/bambu-lab-p2s.png",
+  "contributor": "Matt Warner"
  }
 ]

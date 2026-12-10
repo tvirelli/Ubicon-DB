@@ -1,0 +1,17 @@
+[
+ {
+  "id": "sonos-play-5-gen-2",
+  "name": "Sonos PLAY:5 (Gen 2)",
+  "vendor": "Sonos",
+  "model": "PLAY:5 Gen 2",
+  "category": "speaker",
+  "keywords": [
+   "play5",
+   "play:5",
+   "five",
+   "wireless speaker"
+  ],
+  "icon": "icons/sonos-play-5-gen-2.png",
+  "contributor": "Matt Warner"
+ }
+]

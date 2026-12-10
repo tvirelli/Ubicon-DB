@@ -1,0 +1,17 @@
+[
+ {
+  "id": "irobot-roomba-j7-plus",
+  "name": "iRobot Roomba j7+",
+  "vendor": "iRobot",
+  "model": "Roomba j7+",
+  "category": "appliance",
+  "keywords": [
+   "robot vacuum",
+   "roomba",
+   "clean base",
+   "j7"
+  ],
+  "icon": "icons/irobot-roomba-j7-plus.png",
+  "contributor": "Matt Warner"
+ }
+]

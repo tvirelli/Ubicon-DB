@@ -1,0 +1,16 @@
+[
+ {
+  "id": "phyn-plus-gen-2",
+  "name": "Phyn Plus (Gen 2)",
+  "vendor": "Phyn",
+  "model": "Phyn Plus Gen 2",
+  "category": "sensor",
+  "keywords": [
+   "water shutoff",
+   "leak detection",
+   "water monitor"
+  ],
+  "icon": "icons/phyn-plus-gen-2.png",
+  "contributor": "Matt Warner"
+ }
+]

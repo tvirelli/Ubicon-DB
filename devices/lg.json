@@ -12,5 +12,67 @@
   ],
   "icon": "icons/lg-oled-c4.png",
   "contributor": "Tony Virelli"
+ },
+ {
+  "id": "lg-oled-g5",
+  "name": "LG OLED evo G5",
+  "vendor": "LG",
+  "model": "OLED G5",
+  "category": "tv",
+  "keywords": [
+   "oled",
+   "webos",
+   "gallery",
+   "oled77g5wua",
+   "oled65g5wua",
+   "oled55g5wua"
+  ],
+  "icon": "icons/lg-oled-g5.png",
+  "contributor": "Matt Warner"
+ },
+ {
+  "id": "lg-oled-c6",
+  "name": "LG OLED evo C6",
+  "vendor": "LG",
+  "model": "OLED C6",
+  "category": "tv",
+  "keywords": [
+   "oled",
+   "webos",
+   "oled55c6pua",
+   "oled65c6pua",
+   "oled77c6pua"
+  ],
+  "icon": "icons/lg-oled-c6.png",
+  "contributor": "Matt Warner"
+ },
+ {
+  "id": "lg-wm8980hva",
+  "name": "LG WM8980HVA Washer",
+  "vendor": "LG",
+  "model": "WM8980HVA",
+  "category": "appliance",
+  "keywords": [
+   "washer",
+   "washing machine",
+   "front load",
+   "thinq"
+  ],
+  "icon": "icons/lg-wm8980hva.png",
+  "contributor": "Matt Warner"
+ },
+ {
+  "id": "lg-dlex8980v",
+  "name": "LG DLEX8980V Dryer",
+  "vendor": "LG",
+  "model": "DLEX8980V",
+  "category": "appliance",
+  "keywords": [
+   "dryer",
+   "electric dryer",
+   "thinq"
+  ],
+  "icon": "icons/lg-dlex8980v.png",
+  "contributor": "Matt Warner"
  }
 ]

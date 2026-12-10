@@ -1,0 +1,17 @@
+[
+ {
+  "id": "jetkvm-mini",
+  "name": "JetKVM Mini",
+  "vendor": "JetKVM",
+  "model": "JetKVM Mini",
+  "category": "network",
+  "keywords": [
+   "kvm",
+   "ip kvm",
+   "kvm over ip",
+   "remote access"
+  ],
+  "icon": "icons/jetkvm-mini.png",
+  "contributor": "Matt Warner"
+ }
+]

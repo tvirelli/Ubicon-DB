@@ -1,0 +1,17 @@
+[
+ {
+  "id": "dell-pro-14-plus",
+  "name": "Dell Pro 14 Plus",
+  "vendor": "Dell",
+  "model": "Pro 14 Plus (PB14250)",
+  "category": "computer",
+  "keywords": [
+   "laptop",
+   "notebook",
+   "pb14250",
+   "business laptop"
+  ],
+  "icon": "icons/dell-pro-14-plus.png",
+  "contributor": "Matt Warner"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "whisker-litter-robot-4",
+  "name": "Litter-Robot 4",
+  "vendor": "Whisker",
+  "model": "Litter-Robot 4",
+  "category": "appliance",
+  "keywords": [
+   "litter box",
+   "self-cleaning",
+   "pet",
+   "litter-robot"
+  ],
+  "icon": "icons/whisker-litter-robot-4.png",
+  "contributor": "Matt Warner"
+ }
+]

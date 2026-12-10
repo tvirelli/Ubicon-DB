@@ -1,0 +1,16 @@
+[
+ {
+  "id": "franklinwh-apower-2",
+  "name": "FranklinWH aPower 2",
+  "vendor": "FranklinWH",
+  "model": "aPower 2",
+  "category": "energy",
+  "keywords": [
+   "home battery",
+   "battery storage",
+   "franklin"
+  ],
+  "icon": "icons/franklinwh-apower-2.png",
+  "contributor": "Matt Warner"
+ }
+]

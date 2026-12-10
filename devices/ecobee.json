@@ -1,0 +1,16 @@
+[
+ {
+  "id": "ecobee-smart-thermostat-premium",
+  "name": "ecobee Smart Thermostat Premium",
+  "vendor": "ecobee",
+  "model": "Smart Thermostat Premium",
+  "category": "thermostat",
+  "keywords": [
+   "thermostat",
+   "smart thermostat",
+   "ecobee premium"
+  ],
+  "icon": "icons/ecobee-smart-thermostat-premium.png",
+  "contributor": "Matt Warner"
+ }
+]

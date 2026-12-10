@@ -1,0 +1,16 @@
+[
+ {
+  "id": "nanit-pro",
+  "name": "Nanit Pro",
+  "vendor": "Nanit",
+  "model": "Pro",
+  "category": "camera",
+  "keywords": [
+   "baby monitor",
+   "baby camera",
+   "nursery"
+  ],
+  "icon": "icons/nanit-pro.png",
+  "contributor": "Matt Warner"
+ }
+]
