@@ -1,0 +1,17 @@
+[
+ {
+  "id": "synology-ds418play",
+  "name": "Synology DS418play",
+  "vendor": "Synology",
+  "model": "DS418play",
+  "category": "nas",
+  "keywords": [
+   "diskstation",
+   "4-bay",
+   "nas",
+   "storage"
+  ],
+  "icon": "icons/synology-ds418play.png",
+  "contributor": "Matt Warner"
+ }
+]
